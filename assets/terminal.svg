@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430">
+<defs>
+  <linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00ff99"/><stop offset=".5" stop-color="#0077ff"/><stop offset="1" stop-color="#ff2bd6"/></linearGradient>
+  <radialGradient id="gl" cx="15%" cy="0%" r="80%"><stop offset="0" stop-color="#00ff99" stop-opacity=".10"/><stop offset="1" stop-color="#00ff99" stop-opacity="0"/></radialGradient>
+  <clipPath id="c0"><rect x="118" y="96" height="30" width="0"><animate attributeName="width" from="0" to="77.19999999999999" begin="0.3s" dur="0.33s" fill="freeze"/></rect></clipPath><clipPath id="c2"><rect x="118" y="174" height="30" width="0"><animate attributeName="width" from="0" to="189.2" begin="1.8s" dur="0.88s" fill="freeze"/></rect></clipPath><clipPath id="c5"><rect x="118" y="280" height="30" width="0"><animate attributeName="width" from="0" to="166.79999999999998" begin="3.6s" dur="0.77s" fill="freeze"/></rect></clipPath><clipPath id="c7"><rect x="118" y="358" height="30" width="0"><animate attributeName="width" from="0" to="133.2" begin="5.4s" dur="0.60s" fill="freeze"/></rect></clipPath>
+</defs>
+<style>
+  text{font-family:'JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace;font-size:18px}
+  .ln{opacity:0;animation:ln .25s ease-out forwards}
+  @keyframes ln{to{opacity:1}}
+  .cur{animation:cur 1s steps(1) infinite}@keyframes cur{50%{opacity:0}}
+  .run{stroke-dasharray:260 2600;animation:run 6s linear infinite}
+  @keyframes run{to{stroke-dashoffset:-2860}}
+</style>
+<rect x="20" y="10" width="1160" height="410" rx="16" fill="#0a0e17"/>
+<rect x="20" y="10" width="1160" height="410" rx="16" fill="url(#gl)"/>
+<rect x="20" y="10" width="1160" height="410" rx="16" fill="none" stroke="#21262d" stroke-width="1.5"/>
+<rect class="run" x="20" y="10" width="1160" height="410" rx="16" fill="none" stroke="url(#bd)" stroke-width="2.5" pathLength="2860"/>
+<path d="M36 10h1128a16 16 0 0 1 16 16v28H20V26a16 16 0 0 1 16-16z" fill="#111722"/>
+<circle cx="50" cy="32" r="7" fill="#ff5f57"/><circle cx="74" cy="32" r="7" fill="#febc2e"/><circle cx="98" cy="32" r="7" fill="#28c840"/>
+<text x="600" y="38" text-anchor="middle" fill="#8b949e" style="font-size:15px">kayx@dev — ~/profile — zsh</text>
+<g class="ln" style="animation-delay:0.3s"><text x="70" y="118"><tspan fill="#00ff99">❯</tspan><tspan fill="#0077ff"> ~</tspan></text></g>
+      <text x="122" y="118" fill="#e6edf3" clip-path="url(#c0)">whoami</text><g class="ln" style="animation-delay:1.2s"><text x="70" y="152" font-size="16.5"><tspan fill="#e6edf3" font-weight="700">KayX</tspan><tspan fill="#8b949e"> — Full-Stack Developer &amp; Founder @ </tspan><tspan fill="#00ff99">KayX SL</tspan></text></g><g class="ln" style="animation-delay:1.8s"><text x="70" y="196"><tspan fill="#00ff99">❯</tspan><tspan fill="#0077ff"> ~</tspan></text></g>
+      <text x="122" y="196" fill="#e6edf3" clip-path="url(#c2)">cat ./stack.json</text><g class="ln" style="animation-delay:2.9s"><text x="70" y="230" font-size="16.5"><tspan fill="#8b949e">{ </tspan><tspan fill="#7ee787">"front"</tspan><tspan fill="#8b949e">: [</tspan><tspan fill="#a5d6ff">"Next.js", "React", "Tailwind"</tspan><tspan fill="#8b949e">],  </tspan><tspan fill="#7ee787">"back"</tspan><tspan fill="#8b949e">: [</tspan><tspan fill="#a5d6ff">"Node.js", "Express", "NextAuth"</tspan><tspan fill="#8b949e">],</tspan></text></g><g class="ln" style="animation-delay:3s"><text x="70" y="258" font-size="16.5"><tspan fill="#8b949e">  </tspan><tspan fill="#7ee787">"data"</tspan><tspan fill="#8b949e">: [</tspan><tspan fill="#a5d6ff">"MongoDB", "MySQL"</tspan><tspan fill="#8b949e">],  </tspan><tspan fill="#7ee787">"ops"</tspan><tspan fill="#8b949e">: [</tspan><tspan fill="#a5d6ff">"Docker", "Linux", "Git"</tspan><tspan fill="#8b949e">],  </tspan><tspan fill="#7ee787">"bots"</tspan><tspan fill="#8b949e">: [</tspan><tspan fill="#a5d6ff">"discord.js"</tspan><tspan fill="#8b949e">] }</tspan></text></g><g class="ln" style="animation-delay:3.6s"><text x="70" y="302"><tspan fill="#00ff99">❯</tspan><tspan fill="#0077ff"> ~</tspan></text></g>
+      <text x="122" y="302" fill="#e6edf3" clip-path="url(#c5)">./status --now</text><g class="ln" style="animation-delay:4.8s"><text x="70" y="336" font-size="16.5"><tspan fill="#00ff99">▸</tspan><tspan fill="#e6edf3"> building </tspan><tspan fill="#00e0ff">999wrld Network</tspan><tspan fill="#00ff99">    ▸</tspan><tspan fill="#e6edf3"> shipping </tspan><tspan fill="#00e0ff">Cloudsting</tspan><tspan fill="#00ff99">    ▸</tspan><tspan fill="#e6edf3"> open to </tspan><tspan fill="#ffd33d">freelance</tspan></text></g><g class="ln" style="animation-delay:5.4s"><text x="70" y="380"><tspan fill="#00ff99">❯</tspan><tspan fill="#0077ff"> ~</tspan></text></g>
+      <text x="122" y="380" fill="#e6edf3" clip-path="url(#c7)">echo $MOTTO</text><g class="ln" style="animation-delay:6.5s"><text x="70" y="414" font-size="16.5"><tspan fill="#ff7bd5">"secure by default, scalable by design."</tspan></text></g><g class="ln" style="animation-delay:7s"><text x="70" y="442"><tspan fill="#00ff99">❯</tspan><tspan fill="#0077ff"> ~</tspan><tspan class="cur" fill="#00ff99"> █</tspan></text></g>
+</svg>

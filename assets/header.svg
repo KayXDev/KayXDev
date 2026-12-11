@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440">
+<defs>
+  <linearGradient id="t" x1="0" x2="1"><stop offset="0" stop-color="#00ff99"/><stop offset=".5" stop-color="#00e0ff"/><stop offset="1" stop-color="#0077ff"/>
+    <animate attributeName="x1" values="0;-1;0" dur="6s" repeatCount="indefinite"/><animate attributeName="x2" values="1;2;1" dur="6s" repeatCount="indefinite"/></linearGradient>
+  <radialGradient id="ga"><stop offset="0" stop-color="#00ff99" stop-opacity=".28"/><stop offset="1" stop-color="#00ff99" stop-opacity="0"/></radialGradient>
+  <radialGradient id="gb"><stop offset="0" stop-color="#0077ff" stop-opacity=".32"/><stop offset="1" stop-color="#0077ff" stop-opacity="0"/></radialGradient>
+  <linearGradient id="hz" x1="0" x2="1"><stop offset="0" stop-color="#00ff99" stop-opacity="0"/><stop offset=".5" stop-color="#00ffcc"/><stop offset="1" stop-color="#0077ff" stop-opacity="0"/></linearGradient>
+  <linearGradient id="ff" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05070d"/><stop offset=".45" stop-color="#05070d" stop-opacity="0"/></linearGradient>
+  <linearGradient id="sb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00ff99" stop-opacity="0"/><stop offset="1" stop-color="#00ff99" stop-opacity=".07"/></linearGradient>
+  <filter id="glow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="soft"><feGaussianBlur stdDeviation="2"/></filter>
+  <clipPath id="floor"><rect y="315" width="1200" height="125"/></clipPath>
+  <clipPath id="sub"><rect x="300" y="250" height="40" width="0"><animate attributeName="width" from="0" to="600" begin="0.6s" dur="1.6s" fill="freeze" calcMode="spline" keySplines=".4 0 .2 1" keyTimes="0;1"/></rect></clipPath>
+  <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1.5" fill="#000" fill-opacity=".35"/></pattern>
+</defs>
+<style>
+  .hl{stroke:#00ff99;stroke-width:1.2;animation:hl 3s cubic-bezier(.6,0,1,.5) infinite}
+  @keyframes hl{0%{transform:translateY(0);opacity:0}15%{opacity:.9}100%{transform:translateY(125px);opacity:.9}}
+  .orb{animation:orb 8s ease-in-out infinite}
+  @keyframes orb{0%,100%{opacity:.7}50%{opacity:1}}
+  .pt{animation:pt 8s linear infinite;opacity:0}
+  @keyframes pt{0%{transform:translateY(0);opacity:0}10%{opacity:.9}100%{transform:translateY(-315px);opacity:0}}
+  .fl{animation:fl 5s ease-in-out infinite}
+  @keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+  .gc{animation:gc 5s steps(1) infinite}
+  .gm{animation:gm 5s steps(1) infinite}
+  .gx{animation:gx 5s steps(1) infinite}
+  @keyframes gc{0%,82%,100%{transform:translate(0,0);opacity:0}83%{transform:translate(-9px,3px);opacity:.85}85%{transform:translate(6px,-2px);opacity:.85}87%{transform:translate(-4px,0);opacity:.85}89%{opacity:0}}
+  @keyframes gm{0%,82%,100%{transform:translate(0,0);opacity:0}83%{transform:translate(8px,-3px);opacity:.85}85%{transform:translate(-6px,2px);opacity:.85}87%{transform:translate(4px,1px);opacity:.85}89%{opacity:0}}
+  @keyframes gx{0%,82%,100%{transform:translate(0,0)}83%{transform:translate(3px,0)}85%{transform:translate(-3px,0)}87%{transform:translate(1px,0)}89%{transform:translate(0,0)}}
+  .sbar{animation:sbar 6s linear infinite}
+  @keyframes sbar{0%{transform:translateY(-120px)}100%{transform:translateY(440px)}}
+  .blink{animation:blink 1.6s ease-in-out infinite}
+  @keyframes blink{0%,100%{opacity:1}50%{opacity:.2}}
+  .cur{animation:cur 1s steps(1) infinite}
+  @keyframes cur{50%{opacity:0}}
+  .in{opacity:0;animation:in 1s ease-out forwards}
+  @keyframes in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+</style>
+<rect width="1200" height="440" fill="#05070d"/>
+<ellipse class="orb" cx="260" cy="150" rx="420" ry="260" fill="url(#ga)"/>
+<ellipse class="orb" cx="960" cy="170" rx="460" ry="280" fill="url(#gb)" style="animation-delay:-4s"/>
+
+<g clip-path="url(#floor)" opacity=".55">
+  <path d="M600 315L-1020 440M600 315L-885 440M600 315L-750 440M600 315L-615 440M600 315L-480 440M600 315L-345 440M600 315L-210 440M600 315L-75 440M600 315L60 440M600 315L195 440M600 315L330 440M600 315L465 440M600 315L600 440M600 315L735 440M600 315L870 440M600 315L1005 440M600 315L1140 440M600 315L1275 440M600 315L1410 440M600 315L1545 440M600 315L1680 440M600 315L1815 440M600 315L1950 440M600 315L2085 440M600 315L2220 440" stroke="#00ff99" stroke-opacity=".5" stroke-width="1"/>
+  <line class="hl" x1="0" x2="1200" y1="315" y2="315" style="animation-delay:-0s"/><line class="hl" x1="0" x2="1200" y1="315" y2="315" style="animation-delay:-0.42857142857142855s"/><line class="hl" x1="0" x2="1200" y1="315" y2="315" style="animation-delay:-0.8571428571428571s"/><line class="hl" x1="0" x2="1200" y1="315" y2="315" style="animation-delay:-1.2857142857142858s"/><line class="hl" x1="0" x2="1200" y1="315" y2="315" style="animation-delay:-1.7142857142857142s"/><line class="hl" x1="0" x2="1200" y1="315" y2="315" style="animation-delay:-2.142857142857143s"/><line class="hl" x1="0" x2="1200" y1="315" y2="315" style="animation-delay:-2.5714285714285716s"/>
+  <rect y="315" width="1200" height="125" fill="url(#ff)"/>
+</g>
+<rect x="0" y="314" width="1200" height="2" fill="url(#hz)"/>
+<rect x="100" y="311" width="1000" height="8" fill="url(#hz)" filter="url(#soft)" opacity=".8"/>
+<circle class="pt" cx="129" cy="315" r="1.7" fill="#00b3ff" style="animation-duration:5.3s;animation-delay:-1.1s"/><circle class="pt" cx="409" cy="315" r="1.0" fill="#00ff99" style="animation-duration:10.3s;animation-delay:-4.9s"/><circle class="pt" cx="87" cy="315" r="1.1" fill="#00ff99" style="animation-duration:5.6s;animation-delay:-4.5s"/><circle class="pt" cx="1048" cy="315" r="2.2" fill="#00b3ff" style="animation-duration:7.9s;animation-delay:-0.1s"/><circle class="pt" cx="146" cy="315" r="2.3" fill="#00ff99" style="animation-duration:7.7s;animation-delay:-0.3s"/><circle class="pt" cx="586" cy="315" r="2.4" fill="#00ff99" style="animation-duration:5.0s;animation-delay:-7.2s"/><circle class="pt" cx="544" cy="315" r="1.9" fill="#00b3ff" style="animation-duration:5.2s;animation-delay:-8.3s"/><circle class="pt" cx="29" cy="315" r="2.1" fill="#00ff99" style="animation-duration:9.3s;animation-delay:-9.0s"/><circle class="pt" cx="60" cy="315" r="2.1" fill="#00ff99" style="animation-duration:10.0s;animation-delay:-5.5s"/><circle class="pt" cx="856" cy="315" r="2.5" fill="#00b3ff" style="animation-duration:10.4s;animation-delay:-6.6s"/><circle class="pt" cx="988" cy="315" r="1.9" fill="#00ff99" style="animation-duration:8.3s;animation-delay:-6.8s"/><circle class="pt" cx="1068" cy="315" r="1.4" fill="#00ff99" style="animation-duration:8.9s;animation-delay:-9.5s"/><circle class="pt" cx="663" cy="315" r="1.1" fill="#00b3ff" style="animation-duration:9.1s;animation-delay:-5.9s"/><circle class="pt" cx="781" cy="315" r="2.1" fill="#00ff99" style="animation-duration:10.7s;animation-delay:-2.6s"/><circle class="pt" cx="814" cy="315" r="1.3" fill="#00ff99" style="animation-duration:8.5s;animation-delay:-0.6s"/><circle class="pt" cx="1117" cy="315" r="1.2" fill="#00b3ff" style="animation-duration:6.6s;animation-delay:-6.7s"/><circle class="pt" cx="700" cy="315" r="1.9" fill="#00ff99" style="animation-duration:5.3s;animation-delay:-1.6s"/><circle class="pt" cx="320" cy="315" r="2.3" fill="#00ff99" style="animation-duration:9.0s;animation-delay:-1.0s"/><circle class="pt" cx="84" cy="315" r="1.4" fill="#00b3ff" style="animation-duration:6.0s;animation-delay:-5.5s"/><circle class="pt" cx="795" cy="315" r="2.4" fill="#00ff99" style="animation-duration:5.6s;animation-delay:-8.2s"/><circle class="pt" cx="209" cy="315" r="1.1" fill="#00ff99" style="animation-duration:8.3s;animation-delay:-2.3s"/><circle class="pt" cx="130" cy="315" r="1.0" fill="#00b3ff" style="animation-duration:9.9s;animation-delay:-8.5s"/><circle class="pt" cx="663" cy="315" r="2.2" fill="#00ff99" style="animation-duration:6.4s;animation-delay:-0.4s"/><circle class="pt" cx="968" cy="315" r="2.0" fill="#00ff99" style="animation-duration:10.1s;animation-delay:-0.1s"/><circle class="pt" cx="289" cy="315" r="1.0" fill="#00b3ff" style="animation-duration:5.2s;animation-delay:-7.4s"/><circle class="pt" cx="1001" cy="315" r="1.0" fill="#00ff99" style="animation-duration:5.1s;animation-delay:-6.1s"/>
+
+<g font-family="'JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace" font-size="15">
+  <text x="36" y="42" fill="#00ff99">kayx@dev<tspan fill="#8b949e">:~$</tspan><tspan fill="#e6edf3"> ./launch --profile</tspan><tspan class="cur" fill="#00ff99"> █</tspan></text>
+  <g transform="translate(1066 36)"><circle class="blink" cx="0" cy="0" r="6" fill="#00ff99"/><circle cx="0" cy="0" r="12" fill="#00ff99" fill-opacity=".15" class="blink"/><text x="16" y="5" fill="#00ff99" letter-spacing="2">ONLINE</text></g>
+</g>
+
+<g class="fl" style="animation-delay:-0s"><g transform="translate(117.30000000000001 92)">
+      <rect width="105.39999999999999" height="34" rx="17" fill="#ffffff" fill-opacity=".08" stroke="#ffffff" stroke-opacity=".7"/>
+      <circle cx="16" cy="17" r="4" fill="#ffffff"/>
+      <text x="58.699999999999996" y="22.5" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace" font-size="16" fill="#e6edf3">Next.js</text></g></g>
+<g class="fl" style="animation-delay:-1.2s"><g transform="translate(962 100)">
+      <rect width="136" height="34" rx="17" fill="#3b9cff" fill-opacity=".08" stroke="#3b9cff" stroke-opacity=".7"/>
+      <circle cx="16" cy="17" r="4" fill="#3b9cff"/>
+      <text x="74" y="22.5" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace" font-size="16" fill="#e6edf3">TypeScript</text></g></g>
+<g class="fl" style="animation-delay:-2.5s"><g transform="translate(87.30000000000001 205)">
+      <rect width="105.39999999999999" height="34" rx="17" fill="#3fb950" fill-opacity=".08" stroke="#3fb950" stroke-opacity=".7"/>
+      <circle cx="16" cy="17" r="4" fill="#3fb950"/>
+      <text x="58.699999999999996" y="22.5" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace" font-size="16" fill="#e6edf3">Node.js</text></g></g>
+<g class="fl" style="animation-delay:-3.4s"><g transform="translate(1007.3 215)">
+      <rect width="105.39999999999999" height="34" rx="17" fill="#00ed64" fill-opacity=".08" stroke="#00ed64" stroke-opacity=".7"/>
+      <circle cx="16" cy="17" r="4" fill="#00ed64"/>
+      <text x="58.699999999999996" y="22.5" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace" font-size="16" fill="#e6edf3">MongoDB</text></g></g>
+<g class="fl" style="animation-delay:-1.8s"><g transform="translate(182 270)">
+      <rect width="136" height="34" rx="17" fill="#7289ff" fill-opacity=".08" stroke="#7289ff" stroke-opacity=".7"/>
+      <circle cx="16" cy="17" r="4" fill="#7289ff"/>
+      <text x="74" y="22.5" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace" font-size="16" fill="#e6edf3">discord.js</text></g></g>
+<g class="fl" style="animation-delay:-4.1s"><g transform="translate(912.4 275)">
+      <rect width="95.19999999999999" height="34" rx="17" fill="#2496ed" fill-opacity=".08" stroke="#2496ed" stroke-opacity=".7"/>
+      <circle cx="16" cy="17" r="4" fill="#2496ed"/>
+      <text x="53.599999999999994" y="22.5" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace" font-size="16" fill="#e6edf3">Docker</text></g></g>
+
+<g class="in" style="animation-delay:.1s">
+<g font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="168" text-anchor="middle" letter-spacing="26">
+  <text class="gc" x="612" y="214" fill="#00fff0">KAYX</text>
+  <text class="gm" x="612" y="214" fill="#ff2bd6">KAYX</text>
+  <g class="gx"><text x="612" y="214" fill="url(#t)" filter="url(#glow)">KAYX</text></g>
+</g>
+</g>
+<g clip-path="url(#sub)">
+  <text x="600" y="276" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace" font-size="20" letter-spacing="5" fill="#c9d1d9"><tspan fill="#00ff99">&lt;</tspan> FULL-STACK DEVELOPER <tspan fill="#00ff99">/&gt;</tspan></text>
+</g>
+<text class="in" style="animation-delay:1.8s" x="600" y="365" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace" font-size="15" letter-spacing="4" fill="#8b949e">WEB PLATFORMS  ·  DISCORD BOTS  ·  APIS  ·  FOUNDER @ KAYX SL</text>
+
+<rect width="1200" height="440" fill="url(#scan)"/>
+<rect class="sbar" width="1200" height="120" fill="url(#sb)"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="70" viewBox="0 0 1200 70">
+<defs>
+  <linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#00ff99"/><stop offset=".6" stop-color="#0077ff" stop-opacity=".6"/><stop offset="1" stop-color="#0077ff" stop-opacity="0"/></linearGradient>
+  <filter id="g" x="-20%" y="-100%" width="140%" height="300%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <clipPath id="c"><rect width="0" height="70"><animate attributeName="width" from="0" to="1200" dur="1.4s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".4 0 .2 1"/></rect></clipPath>
+</defs>
+<style>.sh{animation:sh 3.5s linear infinite}@keyframes sh{from{transform:translateX(-200px)}to{transform:translateX(1300px)}}
+.cur{animation:cur 1s steps(1) infinite}@keyframes cur{50%{opacity:0}}</style>
+<g clip-path="url(#c)">
+  <text x="4" y="44" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace" font-size="30" font-weight="700" fill="#e6edf3" filter="url(#g)"><tspan fill="#00ff99">04.</tspan> GITHUB_ACTIVITY<tspan class="cur" fill="#00ff99">_</tspan></text>
+  <rect x="0" y="62" width="1200" height="2" fill="url(#l)"/>
+  <rect class="sh" x="0" y="61" width="160" height="4" rx="2" fill="#ffffff" fill-opacity=".9" filter="url(#g)"/>
+</g>
+</svg>

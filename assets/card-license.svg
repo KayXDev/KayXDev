@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="330" viewBox="0 0 590 330">
+<defs>
+  <linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd33d"/><stop offset="1" stop-color="#ff6b35"/></linearGradient>
+  <radialGradient id="gl" cx="100%" cy="0%" r="90%"><stop offset="0" stop-color="#ff6b35" stop-opacity=".22"/><stop offset="1" stop-color="#ff6b35" stop-opacity="0"/></radialGradient>
+  <radialGradient id="gl2" cx="0%" cy="100%" r="70%"><stop offset="0" stop-color="#ffd33d" stop-opacity=".12"/><stop offset="1" stop-color="#ffd33d" stop-opacity="0"/></radialGradient>
+  <filter id="g" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#ffffff" fill-opacity=".06"/></pattern>
+</defs>
+<style>
+  .run{stroke-dasharray:180 1640;animation:run 4.8s linear infinite}
+  @keyframes run{to{stroke-dashoffset:-1820}}
+  .bl{animation:bl 1.4s ease-in-out infinite}@keyframes bl{50%{opacity:.25}}
+  .ic{animation:ic 4s ease-in-out infinite;transform-origin:62px 62px}
+  @keyframes ic{0%,100%{transform:rotate(0)}50%{transform:rotate(8deg) scale(1.05)}}
+</style>
+<rect x="4" y="4" width="582" height="322" rx="18" fill="#0a0e17"/>
+<rect x="4" y="4" width="582" height="322" rx="18" fill="url(#dots)"/>
+<rect x="4" y="4" width="582" height="322" rx="18" fill="url(#gl)"/>
+<rect x="4" y="4" width="582" height="322" rx="18" fill="url(#gl2)"/>
+<rect x="4" y="4" width="582" height="322" rx="18" fill="none" stroke="#21262d" stroke-width="1.5"/>
+<rect class="run" x="4" y="4" width="582" height="322" rx="18" fill="none" stroke="url(#bd)" stroke-width="3" pathLength="1820" filter="url(#g)"/>
+<g class="ic"><rect x="32" y="32" width="60" height="60" rx="16" fill="url(#bd)"/><text x="62" y="74" text-anchor="middle" font-size="30">🔑</text></g>
+<text x="110" y="58" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="28" font-weight="800" fill="#ffffff">License System</text>
+<text x="110" y="86" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace" font-size="14" fill="#ffd33d">licensing API  ·  security-first</text>
+<g transform="translate(466 34)"><rect width="96" height="28" rx="14" fill="#8b949e" fill-opacity=".1" stroke="#8b949e" stroke-opacity=".5"/><text x="48" y="19" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace" font-size="13" font-weight="700" fill="#8b949e">PRIVATE</text></g>
+<text y="138" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="17" fill="#9da7b3"><tspan x="32" dy="0">API-driven license platform: key validation,</tspan><tspan x="32" dy="25">expiration logic and a security-focused</tspan><tspan x="32" dy="25">backend for protecting software.</tspan></text>
+<text x="558" y="244" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace" font-size="14" fill="#8b949e">REST  ·  validation  ·  expiry</text>
+<g transform="translate(32 268)"><rect width="86.19999999999999" height="30" rx="8" fill="#3fb950" fill-opacity=".1" stroke="#3fb950" stroke-opacity=".45"/><text x="43.099999999999994" y="20" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace" font-size="14" fill="#3fb950">Node.js</text></g><g transform="translate(128.2 268)"><rect width="94.8" height="30" rx="8" fill="#00e0ff" fill-opacity=".1" stroke="#00e0ff" stroke-opacity=".45"/><text x="47.4" y="20" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace" font-size="14" fill="#00e0ff">REST API</text></g><g transform="translate(233 268)"><rect width="51.8" height="30" rx="8" fill="#ff6bcb" fill-opacity=".1" stroke="#ff6bcb" stroke-opacity=".45"/><text x="25.9" y="20" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace" font-size="14" fill="#ff6bcb">JWT</text></g>
+</svg>

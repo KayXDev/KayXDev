@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="330" viewBox="0 0 590 330">
+<defs>
+  <linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00e0ff"/><stop offset="1" stop-color="#7c3aed"/></linearGradient>
+  <radialGradient id="gl" cx="100%" cy="0%" r="90%"><stop offset="0" stop-color="#7c3aed" stop-opacity=".22"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
+  <radialGradient id="gl2" cx="0%" cy="100%" r="70%"><stop offset="0" stop-color="#00e0ff" stop-opacity=".12"/><stop offset="1" stop-color="#00e0ff" stop-opacity="0"/></radialGradient>
+  <filter id="g" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#ffffff" fill-opacity=".06"/></pattern>
+</defs>
+<style>
+  .run{stroke-dasharray:180 1640;animation:run 5.6s linear infinite}
+  @keyframes run{to{stroke-dashoffset:-1820}}
+  .bl{animation:bl 1.4s ease-in-out infinite}@keyframes bl{50%{opacity:.25}}
+  .ic{animation:ic 4s ease-in-out infinite;transform-origin:62px 62px}
+  @keyframes ic{0%,100%{transform:rotate(0)}50%{transform:rotate(8deg) scale(1.05)}}
+</style>
+<rect x="4" y="4" width="582" height="322" rx="18" fill="#0a0e17"/>
+<rect x="4" y="4" width="582" height="322" rx="18" fill="url(#dots)"/>
+<rect x="4" y="4" width="582" height="322" rx="18" fill="url(#gl)"/>
+<rect x="4" y="4" width="582" height="322" rx="18" fill="url(#gl2)"/>
+<rect x="4" y="4" width="582" height="322" rx="18" fill="none" stroke="#21262d" stroke-width="1.5"/>
+<rect class="run" x="4" y="4" width="582" height="322" rx="18" fill="none" stroke="url(#bd)" stroke-width="3" pathLength="1820" filter="url(#g)"/>
+<g class="ic"><rect x="32" y="32" width="60" height="60" rx="16" fill="url(#bd)"/><text x="62" y="74" text-anchor="middle" font-size="30">☁️</text></g>
+<text x="110" y="58" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="28" font-weight="800" fill="#ffffff">Cloudsting</text>
+<text x="110" y="86" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace" font-size="14" fill="#00e0ff">cloudsting.eu  ·  web platform</text>
+<g transform="translate(486 34)"><rect width="76" height="28" rx="14" fill="#00ff99" fill-opacity=".1" stroke="#00ff99" stroke-opacity=".5"/><circle class="bl" cx="17" cy="14" r="5" fill="#00ff99"/><text x="30" y="19" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace" font-size="13" font-weight="700" fill="#00ff99">LIVE</text></g>
+<text y="138" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="17" fill="#9da7b3"><tspan x="32" dy="0">TypeScript web platform powering cloudsting.eu.</tspan><tspan x="32" dy="25">Modern UI, fast and production-ready.</tspan></text>
+<text x="558" y="244" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace" font-size="14" fill="#8b949e">★ 1  ·  TypeScript</text>
+<g transform="translate(32 268)"><rect width="112" height="30" rx="8" fill="#3b9cff" fill-opacity=".1" stroke="#3b9cff" stroke-opacity=".45"/><text x="56" y="20" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace" font-size="14" fill="#3b9cff">TypeScript</text></g><g transform="translate(154 268)"><rect width="51.8" height="30" rx="8" fill="#00e0ff" fill-opacity=".1" stroke="#00e0ff" stroke-opacity=".45"/><text x="25.9" y="20" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace" font-size="14" fill="#00e0ff">Web</text></g>
+</svg>
