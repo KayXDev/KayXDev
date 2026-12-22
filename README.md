@@ -52,7 +52,3 @@
   <a href="https://github.com/KayXDev"><img src="https://img.shields.io/badge/GitHub-KayXDev-e6edf3?style=for-the-badge&logo=github&logoColor=white&labelColor=05070d" alt="GitHub" /></a>
   <img src="https://img.shields.io/badge/Status-open_to_freelance-00ff99?style=for-the-badge&labelColor=05070d" alt="Open to freelance" />
 </p>
-
-<p align="center">
-  <img src="http://188.165.82.209:3000/badge" alt="Status badge" />
-</p>
